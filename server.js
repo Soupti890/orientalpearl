@@ -488,7 +488,41 @@ app.use("/api", (req, res) => {
   res.status(404).json({ error: "API endpoint not found." });
 });
 
+const fs = require("fs");
 const PUBLIC_DIR = path.join(__dirname, "public");
+const IMAGE_DIRS = [
+  path.join(PUBLIC_DIR, "images"),
+  path.join(__dirname, "images"),
+  PUBLIC_DIR,
+  __dirname
+];
+
+// Serve /images directly from public/images/ or root images/
+app.use("/images", express.static(path.join(PUBLIC_DIR, "images"), { maxAge: IS_PROD ? "1d" : 0 }));
+app.use("/images", express.static(path.join(__dirname, "images"), { maxAge: IS_PROD ? "1d" : 0 }));
+
+// Auto-match case/extension differences (.JPG, .jpeg, .png, .webp) in any folder
+app.get("/images/:file", (req, res) => {
+  const requested = path.basename(req.params.file).toLowerCase();
+  const baseName = requested.replace(/\.[^.]+$/, "");
+  const allowedExts = new Set([".jpg", ".jpeg", ".png", ".webp"]);
+
+  for (const dir of IMAGE_DIRS) {
+    if (!fs.existsSync(dir)) continue;
+    const match = fs.readdirSync(dir).find((f) => {
+      const lower = f.toLowerCase();
+      const ext = path.extname(lower);
+      return allowedExts.has(ext) && (lower === requested || lower.replace(/\.[^.]+$/, "") === baseName);
+    });
+    if (match) {
+      if (IS_PROD) res.set("Cache-Control", "public, max-age=86400");
+      return res.sendFile(path.join(dir, match));
+    }
+  }
+
+  return res.status(404).json({ error: "Image not found." });
+});
+
 app.use(express.static(PUBLIC_DIR, { maxAge: IS_PROD ? "1d" : 0 }));
 
 app.get("/{*splat}", (req, res) => {
