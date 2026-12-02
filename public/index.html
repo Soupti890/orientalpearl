@@ -1,0 +1,3321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oriental Pearl — Authentic Tangra-Style Chinese | Chandannagar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Noto+Sans+Bengali:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-ivory: #FAF8F5;
+      --bg-cream: #F5EFE6;
+      --bg-card: #FFFFFF;
+      --bg-champagne: #F8F2E6;
+      --bg-whatsapp-card: #ECF3EF;
+      --crimson: #9E1F1E;
+      --crimson-dark: #7F1716;
+      --crimson-deep: #631111;
+      --ink: #1C1816;
+      --ink-dark: #191211;
+      --footer-bg: #191110;
+      --muted: #5F564F;
+      --muted-light: #8A7F76;
+      --gold: #C89B3C;
+      --gold-soft: #E5D6B8;
+      --border: #E8DFD3;
+      --jade: #305B49;
+      --jade-dark: #234637;
+      --veg: #2E7D32;
+      --nonveg: #9E1F1E;
+      --font-display: 'Cinzel Decorative', Georgia, serif;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-bn: 'Noto Sans Bengali', sans-serif;
+      --shadow-card: 0 6px 24px rgba(28, 24, 22, 0.05);
+      --shadow-elevated: 0 14px 36px rgba(28, 24, 22, 0.12);
+      --shadow-arch-glow: 0 24px 50px -10px rgba(158, 31, 30, 0.28), 0 10px 26px rgba(28, 24, 22, 0.10);
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-ivory);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background-color: var(--bg-ivory);
+      color: var(--ink);
+      overflow-x: hidden;
+      line-height: 1.55;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+    img { display: block; max-width: 100%; }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* ================= HEADER ================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(250, 248, 245, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow 0.25s ease;
+    }
+    .site-header.scrolled {
+      box-shadow: 0 4px 20px rgba(28, 24, 22, 0.06);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      cursor: pointer;
+    }
+    .brand-emblem {
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+    .brand-title {
+      font-family: var(--font-display);
+      font-size: 15.5px;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .brand-bn {
+      font-family: var(--font-bn);
+      font-size: 10.5px;
+      color: var(--crimson);
+      margin-top: 2px;
+      letter-spacing: 0.02em;
+    }
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 28px;
+    }
+    .desktop-nav button {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 19px;
+      color: var(--ink);
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.2s;
+    }
+    .desktop-nav button:hover,
+    .desktop-nav button.active {
+      color: var(--crimson);
+    }
+    .desktop-nav button.active::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; bottom: -2px;
+      height: 1.5px;
+      background: var(--crimson);
+    }
+    .desktop-cta {
+      display: none;
+      align-items: center;
+      gap: 10px;
+    }
+    .hamburger-btn {
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink);
+      transition: all 0.2s ease;
+    }
+    .hamburger-btn:active { transform: scale(0.95); }
+
+    /* Mobile Drawer */
+    .mobile-drawer {
+      position: fixed;
+      top: 70px;
+      left: 0;
+      right: 0;
+      background: var(--bg-ivory);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 24px 48px rgba(25, 17, 16, 0.18);
+      z-index: 880;
+      padding: 8px 22px 24px;
+      transform: translateY(-16px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s ease, transform 0.28s var(--ease-out-expo);
+    }
+    .mobile-drawer.open {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .drawer-link {
+      display: block;
+      width: 100%;
+      text-align: left;
+      padding: 16px 2px;
+      border-bottom: 1px solid var(--border);
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 22px;
+      color: var(--ink);
+      transition: color 0.2s, padding-left 0.2s;
+    }
+    .drawer-link:hover, .drawer-link.active {
+      color: var(--crimson);
+      padding-left: 6px;
+    }
+    .drawer-actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .drawer-actions .btn-primary {
+      flex: 1;
+      justify-content: center;
+    }
+    .drawer-phone-btn {
+      width: 48px;
+      height: 48px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink);
+    }
+  /* ================= BUTTONS & EYEBROWS ================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 15px 26px;
+      transition: transform 0.18s ease, background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-primary {
+      background: var(--crimson);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover {
+      background: var(--crimson-dark);
+      box-shadow: 0 8px 22px rgba(158, 31, 30, 0.28);
+    }
+    .btn-outline {
+      background: var(--bg-card);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    .btn-outline:hover {
+      border-color: var(--crimson);
+      color: var(--crimson);
+    }
+    .btn-champagne {
+      background: var(--bg-champagne);
+      color: var(--ink);
+      border: 1px solid var(--gold-soft);
+    }
+    .btn-champagne:hover {
+      background: #EFE4CE;
+      border-color: var(--gold);
+    }
+    .btn-jade {
+      background: var(--jade);
+      color: #FFFFFF;
+    }
+    .btn-jade:hover {
+      background: var(--jade-dark);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1.5px;
+      background: var(--gold);
+      display: inline-block;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(26px, 6.2vw, 44px);
+      line-height: 1.18;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+    }
+    .section-title em, .italic-accent {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 500;
+      color: var(--crimson);
+      text-transform: none;
+      letter-spacing: 0;
+      font-size: 1.15em;
+      line-height: 1.15;
+    }
+
+    /* ================= VIDEO-MATCHED MASKED TEXT & STAGGER ANIMATIONS ================= */
+    .view-section {
+      display: none;
+      animation: pageFade 0.45s var(--ease-out-expo) forwards;
+    }
+    .view-section.active { display: block; }
+
+    @keyframes pageFade {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Masked line-by-line upward curtain reveal (exact video_1.mp4 effect) */
+    .line-mask {
+      display: block;
+      overflow: hidden;
+      padding-bottom: 0.1em;
+      margin-bottom: -0.06em;
+    }
+    .line-inner {
+      display: block;
+      transform: translateY(115%);
+      opacity: 0;
+      transition: transform 0.88s var(--ease-out-expo), opacity 0.65s ease;
+      will-change: transform, opacity;
+    }
+    .visible .line-inner,
+    .hero-ready .line-inner {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .line-mask:nth-child(1) .line-inner { transition-delay: 0.08s; }
+    .line-mask:nth-child(2) .line-inner { transition-delay: 0.22s; }
+    .line-mask:nth-child(3) .line-inner { transition-delay: 0.36s; }
+
+    /* Hero staggered cascade (matches 00:00.5 -> 00:02.0 in video_1.mp4) */
+    .hero-step {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.72s ease, transform 0.82s var(--ease-out-expo);
+      will-change: transform, opacity;
+    }
+    .hero-ready .hero-step {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .hero-ready .hero-step.s1 { transition-delay: 0.02s; }
+    .hero-ready .hero-step.s2 { transition-delay: 0.52s; }
+    .hero-ready .hero-step.s3 { transition-delay: 0.68s; }
+    .hero-ready .hero-step.s4 { transition-delay: 0.84s; }
+    .hero-ready .hero-step.s5 { transition-delay: 1.02s; }
+
+    /* Scroll reveals */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.75s var(--ease-out-expo), transform 0.8s var(--ease-out-expo);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-arch {
+      opacity: 0;
+      transform: translateY(30px) scale(0.96);
+      transition: opacity 0.9s var(--ease-out-expo), transform 0.95s var(--ease-out-expo);
+    }
+    .reveal-arch.visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .line-inner, .hero-step, .reveal, .reveal-arch {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+    /* ================= HERO ================= */
+    .hero {
+      padding: 34px 0 46px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 38px;
+      align-items: center;
+    }
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .badge-bn {
+      font-family: var(--font-bn);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--crimson);
+      border: 1px solid rgba(158, 31, 30, 0.35);
+      background: rgba(158, 31, 30, 0.03);
+      padding: 5px 12px;
+    }
+    .badge-rating {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink);
+      background: var(--bg-champagne);
+      border: 1px solid var(--gold-soft);
+      padding: 5px 12px;
+    }
+    .badge-rating .star { color: var(--gold); }
+    .hero-headline {
+      font-family: var(--font-display);
+      font-size: clamp(32px, 8.2vw, 56px);
+      line-height: 1.13;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 22px;
+      letter-spacing: 0.01em;
+    }
+    .hero-sub {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(19px, 4.6vw, 22px);
+      line-height: 1.52;
+      color: var(--muted);
+      max-width: 520px;
+      margin-bottom: 26px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .hero-hours {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+    .hero-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 26px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .hero-meta-item svg { color: var(--crimson); }
+
+    /* Arch Photo (with exact warm rose-crimson bottom glow & frosted crowd-favorite overlay) */
+    .arch-frame {
+      position: relative;
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      aspect-ratio: 4 / 4.75;
+      border-radius: 260px 260px 6px 6px;
+      overflow: hidden;
+      background: #1C1412;
+      box-shadow: var(--shadow-arch-glow);
+    }
+    .arch-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.85s var(--ease-out-expo);
+    }
+    .arch-frame:hover img { transform: scale(1.04); }
+    .arch-gradient {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(20, 12, 10, 0.88) 0%, rgba(20, 12, 10, 0.20) 42%, transparent 72%);
+      pointer-events: none;
+    }
+    .hero-arch-bottom {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      z-index: 2;
+    }
+    .tonight-fire {
+      color: #FFFFFF;
+      padding: 18px 14px 20px 18px;
+      position: relative;
+      z-index: 3;
+    }
+    .tonight-fire span {
+      display: block;
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #F3DEC0;
+      margin-bottom: 5px;
+    }
+    .tonight-fire p {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 20px;
+      line-height: 1.2;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+    }
+    .crowd-float-card {
+      background: rgba(250, 248, 245, 0.72);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      padding: 14px 16px 14px 16px;
+      width: 52%;
+      border-top: 1px solid rgba(255, 255, 255, 0.55);
+      border-left: 1px solid rgba(255, 255, 255, 0.45);
+      position: relative;
+    }
+    .crowd-float-card .tag {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      margin-bottom: 4px;
+      display: block;
+    }
+    .crowd-float-card h4 {
+      font-family: var(--font-serif);
+      font-size: 16.5px;
+      font-weight: 600;
+      line-height: 1.22;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .crowd-float-card-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .crowd-float-card .price {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--crimson);
+    }
+    .crowd-flame-icon {
+      color: #FFFFFF;
+      filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.45));
+    }
+
+    /* ================= CRIMSON MARQUEE ================= */
+    .crimson-marquee {
+      background: var(--crimson);
+      color: #FAF4EB;
+      padding: 15px 0;
+      overflow: hidden;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      user-select: none;
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeLeft 28s linear infinite;
+    }
+    .crimson-marquee:hover .marquee-track { animation-play-state: paused; }
+    .marquee-group {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      padding-right: 28px;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 16px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .marquee-diamond {
+      color: var(--gold);
+      font-size: 11px;
+      font-style: normal;
+    }
+    @keyframes marqueeLeft {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    @keyframes marqueeRight {
+      0% { transform: translateX(-50%); }
+      100% { transform: translateX(0); }
+    }
+    /* ================= TANGRA STORY ================= */
+    .story-section {
+      padding: 68px 0;
+    }
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 38px;
+      align-items: center;
+    }
+    .story-arch {
+      aspect-ratio: 4 / 4.25;
+    }
+    .story-copy p {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.72;
+      margin-top: 18px;
+    }
+    .story-copy p em {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 18px;
+      color: var(--crimson);
+    }
+    .story-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 24px 0 28px;
+    }
+    .story-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 9px 14px;
+      font-size: 13px;
+      color: var(--ink);
+    }
+    .story-pill svg { color: var(--crimson); }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      margin-bottom: 22px;
+    }
+    .stat-cell {
+      padding: 22px 16px;
+      text-align: center;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .stat-cell:nth-child(2n) { border-right: none; }
+    .stat-cell:nth-child(n+3) { border-bottom: none; }
+    .stat-val {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--crimson);
+      line-height: 1.15;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+    .stat-label {
+      font-size: 10.5px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+    .text-link-arrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      padding: 6px 0;
+      border-bottom: 1px solid transparent;
+      transition: gap 0.25s ease, border-color 0.25s ease;
+    }
+    .text-link-arrow:hover {
+      gap: 13px;
+      border-bottom-color: var(--crimson);
+    }
+ /* ================= SIGNATURE DISHES ================= */
+    .signature-section {
+      padding: 64px 0;
+      background: var(--bg-cream);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .section-head-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 32px;
+    }
+    .signature-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+    .dish-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.32s ease, box-shadow 0.32s ease;
+    }
+    .dish-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-elevated);
+    }
+    .dish-media {
+      position: relative;
+      aspect-ratio: 16 / 10.5;
+      overflow: hidden;
+      background: #1C1412;
+    }
+    .dish-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s var(--ease-out-expo);
+    }
+    .dish-card:hover .dish-media img { transform: scale(1.06); }
+    .dish-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(20, 14, 12, 0.85) 0%, rgba(20, 14, 12, 0.12) 55%, transparent 100%);
+      pointer-events: none;
+    }
+    .dish-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      z-index: 2;
+      background: var(--crimson);
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 5px 10px;
+    }
+    .dish-overlay-bottom {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      bottom: 14px;
+      z-index: 2;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .dish-overlay-bottom h3 {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 600;
+      color: #FFFFFF;
+      line-height: 1.15;
+    }
+    .dish-price-pill {
+      background: rgba(25, 18, 17, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #F6E6C9;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 10px;
+      white-space: nowrap;
+    }
+    .dish-body {
+      padding: 18px 18px 20px;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* Sweet Finale Dark Card */
+    .sweet-finale-card {
+      background: linear-gradient(145deg, #251B18 0%, #16100F 100%);
+      color: #FAF6F0;
+      padding: 28px 24px;
+      border: 1px solid #352723;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 245px;
+      position: relative;
+      overflow: hidden;
+    }
+    .sweet-finale-card::before {
+      content: "";
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 210px; height: 210px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(200, 155, 60, 0.16), transparent 70%);
+      pointer-events: none;
+    }
+    .sweet-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+    .sweet-finale-card h3 {
+      font-family: var(--font-serif);
+      font-size: 29px;
+      line-height: 1.18;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: #FFFFFF;
+    }
+    .sweet-finale-card p {
+      font-size: 14px;
+      color: rgba(250, 246, 240, 0.78);
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+    .sweet-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .sweet-price {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 24px;
+      color: #E5C274;
+    }
+    /* ================= GUEST LENS MARQUEE ================= */
+    .guest-lens-section {
+      padding: 72px 0;
+      overflow: hidden;
+    }
+    .guest-sub {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 20px;
+      color: var(--muted);
+      margin: 12px 0 22px;
+    }
+    .guest-rows {
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .guest-marquee-row {
+      overflow: hidden;
+      width: 100%;
+    }
+    .guest-track {
+      display: flex;
+      width: max-content;
+      gap: 14px;
+    }
+    .guest-track.left {
+      animation: marqueeLeft 42s linear infinite;
+    }
+    .guest-track.right {
+      animation: marqueeRight 46s linear infinite;
+    }
+    .guest-marquee-row:hover .guest-track {
+      animation-play-state: paused;
+    }
+    .guest-photo-card {
+      position: relative;
+      width: 255px;
+      height: 220px;
+      flex-shrink: 0;
+      overflow: hidden;
+      background: #1C1816;
+      border: 1px solid var(--border);
+      cursor: pointer;
+    }
+    .guest-photo-card.wide {
+      width: 310px;
+    }
+    .guest-photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.55s var(--ease-out-expo);
+    }
+    .guest-photo-card:hover img {
+      transform: scale(1.07);
+    }
+    .guest-photo-caption {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      padding: 26px 14px 11px;
+      background: linear-gradient(to top, rgba(18, 12, 10, 0.85), transparent);
+      color: #FAF4EB;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      opacity: 0.92;
+    }
+
+    /* ================= REVIEWS ================= */
+    .reviews-section {
+      padding: 68px 0;
+      background: var(--bg-cream);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .rating-hero-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin: 18px 0 22px;
+    }
+    .rating-big {
+      font-family: var(--font-display);
+      font-size: 52px;
+      font-weight: 700;
+      color: var(--crimson);
+      line-height: 1;
+    }
+    .stars-gold {
+      color: var(--gold);
+      font-size: 16px;
+      letter-spacing: 2px;
+    }
+    .rating-count-label {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      margin-top: 26px;
+    }
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 24px 22px;
+      box-shadow: var(--shadow-card);
+    }
+    .quote-mark {
+      font-family: var(--font-serif);
+      font-size: 40px;
+      line-height: 0.7;
+      color: var(--gold);
+      margin-bottom: 12px;
+      display: block;
+    }
+    .review-text {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 20px;
+      line-height: 1.5;
+      color: var(--ink);
+      margin-bottom: 18px;
+    }
+    .review-author {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-top: 8px;
+    }
+    .review-meta {
+      font-size: 12px;
+      color: var(--muted-light);
+    }
+
+    /* ================= VISIT US ================= */
+    .visit-section {
+      padding: 68px 0;
+    }
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      margin-top: 28px;
+    }
+    .visit-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 26px 22px;
+      box-shadow: var(--shadow-card);
+    }
+    .visit-card.whatsapp-card {
+      background: var(--bg-whatsapp-card);
+      border-color: #D2E3D9;
+    }
+    .visit-card-icon {
+      color: var(--crimson);
+      margin-bottom: 12px;
+      display: inline-flex;
+    }
+    .whatsapp-card .visit-card-icon { color: var(--jade); }
+    .visit-card h3 {
+      font-family: var(--font-serif);
+      font-size: 26px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .visit-card-sub {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 18px;
+      line-height: 1.6;
+    }
+    .hours-list {
+      list-style: none;
+    }
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid #F0EAE0;
+      font-size: 14px;
+    }
+    .hours-list li:last-child { border-bottom: none; }
+    .hours-list .day { color: var(--muted); }
+    .hours-list .time { font-weight: 600; color: var(--ink); }
+
+    /* ================= CTA BANNER ================= */
+    .cta-banner {
+      background: linear-gradient(135deg, #741615 0%, #9E1F1E 50%, #631111 100%);
+      color: #FFFFFF;
+      text-align: center;
+      padding: 68px 22px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 0%, rgba(255, 224, 168, 0.14), transparent 62%);
+      pointer-events: none;
+    }
+    .cta-banner-eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #ECCF96;
+      margin-bottom: 14px;
+    }
+    .cta-banner h2 {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 7vw, 46px);
+      line-height: 1.18;
+      margin-bottom: 28px;
+      font-weight: 700;
+    }
+    .cta-banner h2 em {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      text-transform: none;
+      font-size: 1.15em;
+    }
+    .cta-banner-btns {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      position: relative;
+      z-index: 1;
+    }
+    .btn-white {
+      background: #FAF8F5;
+      color: var(--ink);
+      min-width: 210px;
+    }
+    .btn-white:hover { background: #FFFFFF; }
+    .btn-ghost-white {
+      background: transparent;
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.42);
+      min-width: 210px;
+    }
+    .btn-ghost-white:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: #FFFFFF;
+      }
+    /* ================= FOOTER ================= */
+    .site-footer {
+      background: var(--footer-bg);
+      color: #DED5CC;
+      padding: 58px 0 34px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 34px;
+      padding-bottom: 38px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .footer-tagline {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 19px;
+      line-height: 1.55;
+      color: #E7DDD3;
+      margin: 16px 0 18px;
+      max-width: 340px;
+    }
+    .footer-bn-tag {
+      display: inline-block;
+      font-family: var(--font-bn);
+      font-size: 13px;
+      color: #DFBD7B;
+      border: 1px solid rgba(223, 189, 123, 0.35);
+      padding: 5px 12px;
+    }
+    .footer-col h4 {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+    .footer-col p, .footer-col a, .footer-col button {
+      display: block;
+      font-size: 14px;
+      color: #CEC4BA;
+      margin-bottom: 10px;
+      line-height: 1.6;
+      text-align: left;
+      transition: color 0.2s;
+    }
+    .footer-col a:hover, .footer-col button:hover { color: #FFFFFF; }
+    .footer-link-inline {
+      display: inline-flex !important;
+      align-items: center;
+      gap: 8px;
+      color: #F3E5CA !important;
+      font-weight: 500;
+    }
+    .footer-bottom {
+      padding-top: 24px;
+      text-align: center;
+      font-size: 12.5px;
+      color: #9A8F85;
+    }
+    .footer-bottom em {
+      display: block;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 15px;
+      color: #B4A89D;
+      margin-top: 6px;
+    }
+
+    /* ================= MENU PAGE ================= */
+    .page-header {
+      padding: 40px 0 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .page-lead {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 20px;
+      color: var(--muted);
+      margin-top: 12px;
+      max-width: 620px;
+      line-height: 1.5;
+    }
+    .menu-controls {
+      margin-top: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .search-box {
+      position: relative;
+      max-width: 520px;
+    }
+    .search-box svg {
+      position: absolute;
+      left: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted-light);
+    }
+    .search-box input {
+      width: 100%;
+      padding: 14px 16px 14px 44px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .search-box input:focus { border-color: var(--crimson); }
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .filter-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 18px;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      transition: all 0.2s ease;
+    }
+    .filter-tab.active {
+      background: var(--crimson);
+      border-color: var(--crimson);
+      color: #FFFFFF;
+    }
+
+    .menu-body {
+      padding: 34px 0 64px;
+    }
+    .menu-category {
+      margin-bottom: 46px;
+    }
+    .menu-cat-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 18px;
+      padding-bottom: 12px;
+      border-bottom: 1.5px solid var(--ink);
+      margin-bottom: 18px;
+    }
+    .menu-cat-title {
+      font-family: var(--font-display);
+      font-size: clamp(20px, 4.8vw, 26px);
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--ink);
+    }
+    .menu-cat-note {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 17px;
+      color: var(--muted);
+    }
+    .menu-items-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+    .menu-item {
+      padding: 18px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .menu-item-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .menu-item-name-wrap {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .diet-mark {
+      width: 14px;
+      height: 14px;
+      border: 1.5px solid var(--veg);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .diet-mark::after {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--veg);
+    }
+    .diet-mark.nonveg { border-color: var(--nonveg); }
+    .diet-mark.nonveg::after { background: var(--nonveg); }
+    .menu-item-name {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+    .menu-item-price {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--crimson);
+      white-space: nowrap;
+    }
+    .menu-item-desc-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      padding-left: 23px;
+    }
+    .menu-item-desc-row.no-icon { padding-left: 0; }
+    .menu-item-desc {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+    .spice-dots {
+      display: inline-flex;
+      gap: 4px;
+      flex-shrink: 0;
+      padding-bottom: 3px;
+    }
+    .spice-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #E2D9CE;
+    }
+    .spice-dot.on { background: var(--crimson); }
+    .variant-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      padding-left: 23px;
+      margin-top: 4px;
+    }
+    .variant-chips.no-icon { padding-left: 0; }
+    .variant-chip {
+      font-size: 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      color: var(--muted);
+    }
+    .variant-chip strong {
+      color: var(--crimson);
+      font-weight: 600;
+      margin-left: 3px;
+    }
+    .menu-footnote {
+      text-align: center;
+      padding: 26px 20px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted-light);
+      line-height: 1.8;
+    }
+    /* ================= EVENTS & CATERING ================= */
+    .events-hero {
+      position: relative;
+      background: #1C1412;
+      color: #FFFFFF;
+      padding: 58px 0 46px;
+      overflow: hidden;
+    }
+    .events-hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('images/97016.jpg');
+      background-size: cover;
+      background-position: center;
+      opacity: 0.28;
+      filter: saturate(0.75);
+    }
+    .events-hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, rgba(22, 14, 12, 0.72), rgba(22, 14, 12, 0.92));
+    }
+    .events-hero .container { position: relative; z-index: 2; }
+    .events-hero .eyebrow { color: #E2C383; }
+    .events-hero .section-title { color: #FFFFFF; }
+    .events-hero .section-title em { color: #E8C988; }
+    .events-hero .page-lead { color: rgba(255, 255, 255, 0.84); }
+    .occasion-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 26px;
+    }
+    .occasion-tag {
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: rgba(255, 255, 255, 0.06);
+      padding: 9px 14px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #FAF4EB;
+    }
+    .packages-section {
+      padding: 62px 0;
+    }
+    .packages-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      margin-top: 32px;
+    }
+    .pkg-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 30px 24px;
+      position: relative;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+    }
+    .pkg-card.featured {
+      border: 1.5px solid var(--gold);
+      box-shadow: 0 12px 34px rgba(200, 155, 60, 0.16);
+    }
+    .pkg-ribbon {
+      position: absolute;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--gold);
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      white-space: nowrap;
+    }
+    .pkg-name {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+    .pkg-price {
+      font-family: var(--font-serif);
+      font-size: 40px;
+      font-weight: 600;
+      color: var(--crimson);
+      line-height: 1.1;
+      margin-bottom: 10px;
+    }
+    .pkg-price span {
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .pkg-desc {
+      font-size: 14px;
+      color: var(--muted);
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+    .pkg-list {
+      list-style: none;
+      margin-bottom: 24px;
+      flex: 1;
+    }
+    .pkg-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 0;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .pkg-list li::before {
+      content: "◆";
+      color: var(--gold);
+      font-size: 9px;
+    }
+
+    /* ================= FORMS & CONTACT ================= */
+    .form-section {
+      padding: 56px 0 68px;
+      background: var(--bg-cream);
+      border-top: 1px solid var(--border);
+    }
+    .form-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 30px 24px;
+      max-width: 680px;
+      margin-top: 24px;
+      box-shadow: var(--shadow-card);
+    }
+    .form-card h3 {
+      font-family: var(--font-serif);
+      font-size: 29px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .form-card-sub {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .field label {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 7px;
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 13px 14px;
+      border: 1px solid var(--border);
+      background: var(--bg-ivory);
+      font-family: inherit;
+      font-size: 14.5px;
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      border-color: var(--crimson);
+      background: #FFFFFF;
+    }
+    .field textarea { min-height: 92px; resize: vertical; }
+    .form-toast {
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: var(--bg-whatsapp-card);
+      border: 1px solid #C2DEC9;
+      color: var(--jade-dark);
+      font-size: 14px;
+      display: none;
+    }
+    .form-toast.show { display: block; animation: pageFade 0.3s ease; }
+
+    .direct-cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .direct-row-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      background: var(--bg-ivory);
+      border: 1px solid var(--border);
+      padding: 16px;
+      transition: border-color 0.2s;
+    }
+    .direct-row-card:hover { border-color: var(--crimson); }
+    .direct-icon-box {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .direct-icon-box.red { background: #F9E8E8; color: var(--crimson); }
+    .direct-icon-box.green { background: #E6F2EB; color: var(--jade); }
+    .direct-icon-box.gold { background: #F7EFE0; color: #9A7222; }
+    .direct-row-card small {
+      display: block;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted-light);
+      margin-bottom: 3px;
+    }
+    .direct-row-card strong {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.45;
+      display: block;
+    }
+    .map-frame-wrap {
+      margin-top: 24px;
+      border: 1px solid var(--border);
+      overflow: hidden;
+      height: 300px;
+      background: #E8E2D8;
+    }
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* FAQ Accordion */
+    .faq-section {
+      padding: 62px 0;
+    }
+    .faq-list {
+      margin-top: 26px;
+      max-width: 780px;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+    .faq-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 2px;
+      text-align: left;
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .faq-plus {
+      width: 30px;
+      height: 30px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      color: var(--crimson);
+      flex-shrink: 0;
+      transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+    }
+    .faq-item.open .faq-plus {
+      transform: rotate(45deg);
+      background: var(--crimson);
+      color: #FFFFFF;
+      border-color: var(--crimson);
+    }
+    .faq-panel {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+    }
+    .faq-panel p {
+      padding: 0 2px 20px;
+      font-size: 14.5px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+    /* ================= PEARL CONCIERGE AI CHAT ================= */
+    .concierge-fab {
+      position: fixed;
+      right: 20px;
+      bottom: 22px;
+      z-index: 950;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--crimson);
+      color: #FFFFFF;
+      box-shadow: 0 10px 28px rgba(158, 31, 30, 0.42);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.24s var(--ease-out-expo), background 0.2s;
+    }
+    .concierge-fab:hover {
+      transform: scale(1.07);
+      background: var(--crimson-dark);
+    }
+    .concierge-fab::after {
+      content: "";
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(158, 31, 30, 0.4);
+      animation: fabPulse 2.4s ease-out infinite;
+      pointer-events: none;
+    }
+    @keyframes fabPulse {
+      0% { transform: scale(1); opacity: 0.7; }
+      100% { transform: scale(1.3); opacity: 0; }
+    }
+
+    .concierge-modal {
+      position: fixed;
+      right: 16px;
+      bottom: 92px;
+      width: min(410px, calc(100vw - 32px));
+      height: min(560px, calc(100vh - 120px));
+      background: var(--bg-ivory);
+      border: 1px solid var(--border);
+      box-shadow: 0 22px 60px rgba(25, 17, 16, 0.28);
+      z-index: 960;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(20px) scale(0.96);
+      pointer-events: none;
+      transition: opacity 0.28s ease, transform 0.28s var(--ease-out-expo);
+    }
+    .concierge-modal.open {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+    .concierge-head {
+      background: var(--crimson);
+      color: #FFFFFF;
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .concierge-head-left {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+    .concierge-head h3 {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 600;
+      line-height: 1.1;
+    }
+    .concierge-head span {
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #F4DEC0;
+    }
+    .concierge-close {
+      color: #FFFFFF;
+      width: 32px;
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      opacity: 0.85;
+    }
+    .concierge-close:hover { opacity: 1; }
+    .concierge-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .concierge-welcome {
+      text-align: center;
+      padding: 16px 8px 10px;
+    }
+    .concierge-welcome h4 {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 22px;
+      color: var(--ink);
+      margin: 12px 0 8px;
+    }
+    .concierge-welcome p {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.55;
+      margin-bottom: 18px;
+    }
+    .concierge-chips {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+    .concierge-chip {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      font-size: 12.5px;
+      color: var(--ink);
+      transition: border-color 0.2s, color 0.2s, background 0.2s;
+    }
+    .concierge-chip:hover {
+      border-color: var(--crimson);
+      color: var(--crimson);
+      background: #FFFDFB;
+    }
+    .chat-bubble {
+      max-width: 86%;
+      padding: 12px 15px;
+      font-size: 13.8px;
+      line-height: 1.58;
+      animation: pageFade 0.25s ease;
+    }
+    .chat-bubble.user {
+      align-self: flex-end;
+      background: var(--crimson);
+      color: #FFFFFF;
+    }
+    .chat-bubble.bot {
+      align-self: flex-start;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--ink);
+    }
+    .typing-dots {
+      display: inline-flex;
+      gap: 5px;
+      padding: 4px 2px;
+    }
+    .typing-dots span {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--crimson);
+      animation: dotBounce 1.1s infinite ease-in-out;
+    }
+    .typing-dots span:nth-child(2) { animation-delay: 0.18s; }
+    .typing-dots span:nth-child(3) { animation-delay: 0.36s; }
+    @keyframes dotBounce {
+      0%, 80%, 100% { transform: scale(0.65); opacity: 0.45; }
+      40% { transform: scale(1.1); opacity: 1; }
+    }
+    .concierge-input-bar {
+      display: flex;
+      gap: 8px;
+      padding: 12px 14px;
+      background: var(--bg-card);
+      border-top: 1px solid var(--border);
+    }
+    .concierge-input-bar input {
+      flex: 1;
+      border: 1px solid var(--border);
+      background: var(--bg-ivory);
+      padding: 11px 13px;
+      font-family: inherit;
+      font-size: 13.5px;
+      color: var(--ink);
+      outline: none;
+    }
+    .concierge-input-bar input:focus { border-color: var(--crimson); }
+    .concierge-send {
+      width: 44px;
+      background: var(--crimson);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .concierge-send:hover { background: var(--crimson-dark); }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 10, 9, 0.92);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+    .lightbox.open { opacity: 1; pointer-events: auto; }
+    .lightbox-inner {
+      max-width: 720px;
+      width: 100%;
+      position: relative;
+    }
+    .lightbox-inner img {
+      width: 100%;
+      max-height: 78vh;
+      object-fit: contain;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .lightbox-cap {
+      color: #EFE5D8;
+      text-align: center;
+      margin-top: 12px;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: -40px;
+      right: 0;
+      color: #FFFFFF;
+      font-size: 26px;
+    }
+
+    /* ================= RESPONSIVE DESKTOP ================= */
+    @media (min-width: 820px) {
+      .desktop-nav, .desktop-cta { display: flex; }
+      .hamburger-btn { display: none; }
+      .hero { padding: 56px 0 64px; }
+      .hero-grid { grid-template-columns: 1.1fr 0.9fr; gap: 52px; }
+      .hero-actions { flex-direction: row; }
+      .story-grid { grid-template-columns: 0.92fr 1.08fr; gap: 56px; }
+      .signature-grid { grid-template-columns: repeat(2, 1fr); }
+      .sweet-finale-card { grid-column: span 2; }
+      .reviews-grid { grid-template-columns: repeat(3, 1fr); }
+      .visit-grid { grid-template-columns: repeat(2, 1fr); }
+      .packages-grid { grid-template-columns: repeat(3, 1fr); }
+      .menu-items-grid { grid-template-columns: repeat(2, 1fr); gap: 0 40px; }
+      .form-grid.two-col { grid-template-columns: 1fr 1fr; }
+      .cta-banner-btns { flex-direction: row; justify-content: center; }
+      .footer-grid { grid-template-columns: 1.4fr 1.1fr 0.8fr 0.9fr; }
+      .guest-photo-card { width: 320px; height: 250px; }
+      .guest-photo-card.wide { width: 380px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <div class="brand" onclick="navigateTo('home')" role="button" tabindex="0">
+        <svg class="brand-emblem" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#9E1F1E"/>
+          <circle cx="24" cy="24" r="18.5" stroke="#E5C274" stroke-width="1" stroke-dasharray="2 2"/>
+          <circle cx="24" cy="21" r="6.5" fill="#FAF8F5"/>
+          <path d="M11 31C14 28.2 18 28.2 21 31C24 28.2 28 28.2 31 31C33.2 29.2 35.5 29.2 37 31" stroke="#FAF8F5" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M14 35C16.8 32.8 20 32.8 24 35C28 32.8 31.2 32.8 34 35" stroke="#E5C274" stroke-width="1.3" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">ORIENTAL PEARL</span>
+          <span class="brand-bn">ওরিয়েন্টাল পার্ল</span>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <button data-nav="story" onclick="goStory()">Story</button>
+        <button data-nav="menu" onclick="navigateTo('menu')">Menu</button>
+        <button data-nav="events" onclick="navigateTo('events')">Events &amp; Catering</button>
+        <button data-nav="contact" onclick="navigateTo('contact')">Contact</button>
+      </nav>
+
+      <div class="desktop-cta">
+        <button class="btn btn-primary" onclick="navigateTo('contact')">BOOK A TABLE</button>
+      </div>
+
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu" onclick="toggleDrawer()">
+        <svg id="hamburgerIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Dropdown Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <button class="drawer-link" onclick="goStory()">Story</button>
+    <button class="drawer-link" onclick="navigateTo('menu')">Menu</button>
+    <button class="drawer-link" onclick="navigateTo('events')">Events &amp; Catering</button>
+    <button class="drawer-link" onclick="navigateTo('contact')">Contact</button>
+    <div class="drawer-actions">
+      <button class="btn btn-primary" onclick="navigateTo('contact')">BOOK A TABLE</button>
+      <a class="drawer-phone-btn" href="tel:+918282090226" aria-label="Call Oriental Pearl">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       VIEW 1: HOME PAGE
+  ========================================================= -->
+  <main id="view-home" class="view-section active">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div id="heroTextCol">
+          <div class="hero-badges hero-step s1">
+            <span class="badge-bn">ওরিয়েন্টাল পার্ল</span>
+            <span class="badge-rating"><span class="star">★</span> 4.7 · 429 Google reviews</span>
+          </div>
+
+          <h1 class="hero-headline">
+            <span class="line-mask"><span class="line-inner">TANGRA FIRE,</span></span>
+            <span class="line-mask"><span class="line-inner">HOLD THE SOUL</span></span>
+            <span class="line-mask"><span class="line-inner">OF CHINATOWN</span></span>
+          </h1>
+
+          <p class="hero-sub hero-step s2">Hand-folded dim sums, the legendary brass chimney broth and noodles tossed over a roaring wok — authentic Tangra-style Chinese, served by the Hooghly in Chandannagar.</p>
+
+          <div class="hero-actions hero-step s3">
+            <button class="btn btn-primary" onclick="navigateTo('contact')">BOOK A TABLE</button>
+            <a class="btn btn-outline" href="tel:+918282090226">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +91 82820 90226
+            </a>
+          </div>
+
+          <div class="hero-hours hero-step s4">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            OPEN DAILY 12 PM – 11 PM
+          </div>
+
+          <div class="hero-meta-strip hero-step s5">
+            <span class="hero-meta-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+              True wok-hei toss
+            </span>
+            <span class="hero-meta-item">₹550 for two (approx.)</span>
+            <span class="hero-meta-item">Veg &amp; non-veg feasts</span>
+          </div>
+        </div>
+
+        <!-- PHOTO PLACE 1: Exact Chef with Wok Flame Photo (97356.png) -->
+        <div class="reveal-arch">
+          <div class="arch-frame">
+            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=1000&q=85" data-fallback="images/97015.jpg" alt="Chef tossing wok over living flame at Oriental Pearl">
+            <div class="arch-gradient"></div>
+            <div class="hero-arch-bottom">
+              <div class="tonight-fire">
+                <span>TONIGHT'S FIRE</span>
+                <p>Wok-tossed over living flame</p>
+              </div>
+              <div class="crowd-float-card">
+                <span class="tag">CROWD FAVORITE</span>
+                <h4>Tangra Style Hakka Chilli Fish</h4>
+                <div class="crowd-float-card-bottom">
+                  <span class="price">₹400</span>
+                  <svg class="crowd-flame-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CRIMSON TEXT MARQUEE -->
+    <div class="crimson-marquee" aria-label="Oriental Pearl highlights">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>HAND-ROLLED DIM SUM</span><span class="marquee-diamond">◆</span>
+          <span>LEGENDARY CHIMNEY SOUP</span><span class="marquee-diamond">◆</span>
+          <span>TANGRA HERITAGE</span><span class="marquee-diamond">◆</span>
+          <span>429+ FIVE-STAR REVIEWS</span><span class="marquee-diamond">◆</span>
+          <span>TRUE WOK-HEI FIRE</span><span class="marquee-diamond">◆</span>
+          <span>BY THE HOOGHLY IN CHANDANNAGAR</span><span class="marquee-diamond">◆</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>HAND-ROLLED DIM SUM</span><span class="marquee-diamond">◆</span>
+          <span>LEGENDARY CHIMNEY SOUP</span><span class="marquee-diamond">◆</span>
+          <span>TANGRA HERITAGE</span><span class="marquee-diamond">◆</span>
+          <span>429+ FIVE-STAR REVIEWS</span><span class="marquee-diamond">◆</span>
+          <span>TRUE WOK-HEI FIRE</span><span class="marquee-diamond">◆</span>
+          <span>BY THE HOOGHLY IN CHANDANNAGAR</span><span class="marquee-diamond">◆</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- THE TANGRA STORY -->
+    <section class="story-section" id="tangra-story">
+      <div class="container story-grid">
+        <!-- PHOTO PLACE 2: Exact Red-Lantern Chinese Interior Photo (97357.png) -->
+        <div class="reveal-arch">
+          <div class="arch-frame story-arch">
+            <img src="https://thenoodleguide.com/images/hero-restaurant.jpg" data-fallback="images/97016.jpg" alt="Traditional Chinese dining hall with glowing crimson lanterns">
+          </div>
+        </div>
+
+        <div class="story-copy reveal">
+          <div class="eyebrow">THE TANGRA STORY</div>
+          <h2 class="section-title">
+            <span class="line-mask"><span class="line-inner">FROM KOLKATA'S</span></span>
+            <span class="line-mask"><span class="line-inner">CHINATOWN</span></span>
+            <span class="line-mask"><span class="line-inner"><em>to the banks of the Hooghly</em></span></span>
+          </h2>
+          <p>When the Hakka culinary masters of Kolkata's Tangra carried their roaring woks beyond the city, Chandannagar got its own pearl — a kitchen where dark soya, crushed garlic, scorching oil and green chillies meet the unhurried grace of a river town.</p>
+          <p>Every dumpling is folded by hand each morning, the chimney broth is simmered low and slow, and every noodle dish leaves the wok with the smoky breath the Chinese call <em>wok hei</em>.</p>
+
+          <div class="story-pills">
+            <span class="story-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg>
+              Hand-folded dim sums
+            </span>
+            <span class="story-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22c4-2 6-5 6-9H6c0 4 2 7 6 9z"/><path d="M8 9V5m4 4V3m4 6V5"/></svg>
+              Brass chimney broth
+            </span>
+            <span class="story-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+              Live wok-hei toss
+            </span>
+            <span class="story-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/></svg>
+              Veg &amp; non-veg feasts
+            </span>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-cell">
+              <div class="stat-val">4.7<span style="font-size:20px;color:var(--crimson)">★</span></div>
+              <div class="stat-label">GOOGLE RATING</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-val">429</div>
+              <div class="stat-label">VERIFIED REVIEWS</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-val">₹550</div>
+              <div class="stat-label">FOR TWO, APPROX.</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-val">12–11</div>
+              <div class="stat-label">OPEN DAILY</div>
+            </div>
+          </div>
+
+          <button class="text-link-arrow" onclick="navigateTo('menu')">EXPLORE THE FULL MENU →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGNATURE DISHES -->
+    <section class="signature-section">
+      <div class="container">
+        <div class="section-head-row reveal">
+          <div>
+            <div class="eyebrow">SIGNATURE DISHES</div>
+            <h2 class="section-title">
+              <span class="line-mask"><span class="line-inner">THE PLATES CHANDANNAGAR</span></span>
+              <span class="line-mask"><span class="line-inner"><em>keeps coming back for</em></span></span>
+            </h2>
+          </div>
+          <button class="btn btn-champagne" onclick="navigateTo('menu')">FULL MENU ↗</button>
+        </div>
+
+        <div class="signature-grid">
+          <article class="dish-card reveal">
+            <div class="dish-media">
+              <span class="dish-badge">CROWD FAVORITE</span>
+              <img src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=900&q=85" data-fallback="images/97017.jpg" alt="Tangra Style Hakka Chilli Fish">
+              <div class="dish-overlay-bottom">
+                <h3>Tangra Style Hakka Chilli Fish</h3>
+                <span class="dish-price-pill">₹400</span>
+              </div>
+            </div>
+            <div class="dish-body">Crisp fish fillet tossed with fiery Kolkata green chillies, dark soya and crushed garlic — the dish our reviews can't stop quoting.</div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-media">
+              <span class="dish-badge">LEGENDARY</span>
+              <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=900&q=85" data-fallback="images/97018.jpg" alt="Chimney Soup">
+              <div class="dish-overlay-bottom">
+                <h3>Chimney Soup</h3>
+                <span class="dish-price-pill">₹350+</span>
+              </div>
+            </div>
+            <div class="dish-body">The brass-chimney broth that built our name — chicken, prawn and egg drop over slow-simmered stock.</div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-media">
+              <span class="dish-badge">CHEF SPECIAL</span>
+              <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=85" data-fallback="images/97012.jpg" alt="Crystal Dumplings & Siu Mai">
+              <div class="dish-overlay-bottom">
+                <h3>Crystal Dumplings &amp; Siu Mai</h3>
+                <span class="dish-price-pill">₹290+</span>
+              </div>
+            </div>
+            <div class="dish-body">Hand-folded translucent wrappers, minced chicken, spring onion and our house chilli jam.</div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-media">
+              <span class="dish-badge">WOK HEI</span>
+              <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=85" data-fallback="images/97014.jpg" alt="Burnt Garlic & Dan Dan Mein">
+              <div class="dish-overlay-bottom">
+                <h3>Burnt Garlic &amp; Dan Dan Mein</h3>
+                <span class="dish-price-pill">₹300+</span>
+              </div>
+            </div>
+            <div class="dish-body">Wok-charred handmade noodles with golden crisped garlic flakes and toasted sesame chilli paste.</div>
+          </article>
+
+          <article class="sweet-finale-card reveal">
+            <div>
+              <span class="sweet-eyebrow">✦ SWEET FINALE</span>
+              <h3>Toffee Walnut with Vanilla Ice Cream</h3>
+              <p>Hot toffee syrup poured over chilled vanilla bean and caramelized walnuts — the table goes quiet.</p>
+            </div>
+            <div class="sweet-footer">
+              <svg width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <circle cx="24" cy="24" r="22" fill="#9E1F1E"/>
+                <circle cx="24" cy="21" r="6" fill="#FAF8F5"/>
+                <path d="M12 32C16 29 20 29 24 32C28 29 32 29 36 32" stroke="#FAF8F5" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              <span class="sweet-price">₹250</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE GUEST LENS (DUAL-ROW CUSTOMER PHOTO MARQUEE) -->
+    <section class="guest-lens-section">
+      <div class="container reveal">
+        <div class="eyebrow">THE GUEST LENS</div>
+        <h2 class="section-title">
+          <span class="line-mask"><span class="line-inner">STRAIGHT FROM OUR</span></span>
+          <span class="line-mask"><span class="line-inner">GUESTS' <em>cameras</em></span></span>
+        </h2>
+        <p class="guest-sub">Real tables, real plates — photographed by the 429 diners who rated us 4.7 on Google.</p>
+        <a class="btn btn-champagne" href="https://maps.app.goo.gl/gTsHtCmqtWhDoX5a6" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          718 PHOTOS ON GOOGLE ↗
+        </a>
+      </div>
+
+      <div class="guest-rows" id="guestLensRows"></div>
+    </section>
+
+    <!-- WORD OF MOUTH (REVIEWS) -->
+    <section class="reviews-section">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">WORD OF MOUTH</div>
+          <h2 class="section-title">
+            <span class="line-mask"><span class="line-inner">LOVED ACROSS</span></span>
+            <span class="line-mask"><span class="line-inner"><em>the river town</em></span></span>
+          </h2>
+          <div class="rating-hero-row">
+            <span class="rating-big">4.7</span>
+            <div>
+              <div class="stars-gold">★★★★★</div>
+              <div class="rating-count-label">429 GOOGLE REVIEWS</div>
+            </div>
+          </div>
+          <a class="btn btn-outline" href="https://maps.app.goo.gl/gTsHtCmqtWhDoX5a6" target="_blank" rel="noopener noreferrer">READ ALL REVIEWS</a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <span class="quote-mark">“</span>
+            <p class="review-text">A must-visit place if you like Chinese food! They offer authentic Chinese food, and the quality of the food is really commendable, as is the quantity.</p>
+            <div class="stars-gold" style="font-size:13px;">★★★★★</div>
+            <div class="review-author">Souvik K.</div>
+            <div class="review-meta">Google review · 2 months ago</div>
+          </article>
+
+          <article class="review-card reveal">
+            <span class="quote-mark">“</span>
+            <p class="review-text">Very delicious food with polite behaviour of staff with reasonable price.</p>
+            <div class="stars-gold" style="font-size:13px;">★★★★★</div>
+            <div class="review-author">Verified diner</div>
+            <div class="review-meta">Google review</div>
+          </article>
+
+          <article class="review-card reveal">
+            <span class="quote-mark">“</span>
+            <p class="review-text">Oriental Pearl Restaurant, the newest authentic Chinese food joint, located near Court More at Chandannagar.</p>
+            <div class="stars-gold" style="font-size:13px;">★★★★★</div>
+            <div class="review-author">Somjit S.</div>
+            <div class="review-meta">Google review · Local Guide</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT US -->
+    <section class="visit-section">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">VISIT US</div>
+          <h2 class="section-title">
+            <span class="line-mask"><span class="line-inner">FIND US NEAR COURT MORE,</span></span>
+            <span class="line-mask"><span class="line-inner"><em>Chandannagar</em></span></span>
+          </h2>
+          <p class="guest-sub">A short drive from Chinsurah, on Nilkantha Sarkar Street in Bagbazar.</p>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-card reveal">
+            <span class="visit-card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </span>
+            <h3>Open every day</h3>
+            <p class="visit-card-sub">Lunch from noon, dinner until eleven.</p>
+            <ul class="hours-list">
+              <li><span class="day">Monday</span><span class="time">12 PM – 11 PM</span></li>
+              <li><span class="day">Tuesday</span><span class="time">12 PM – 11 PM</span></li>
+              <li><span class="day">Wednesday</span><span class="time">12 PM – 11 PM</span></li>
+              <li><span class="day">Thursday</span><span class="time">12 PM – 11 PM</span></li>
+              <li><span class="day">Friday</span><span class="time">12 PM – 11 PM</span></li>
+              <li><span class="day">Saturday</span><span class="time">12 PM – 11 PM</span></li>
+              <li><span class="day">Sunday</span><span class="time">12 PM – 11 PM</span></li>
+            </ul>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:18px;">
+            <div class="visit-card reveal">
+              <span class="visit-card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <h3>The address</h3>
+              <p class="visit-card-sub">337, Ground Floor, Nilkantha Sarkar St, Bagbazar, Sukhsanatantala, Chinsurah, Chandannagar, West Bengal 712136</p>
+              <a class="btn btn-primary" style="width:100%" href="https://maps.app.goo.gl/gTsHtCmqtWhDoX5a6" target="_blank" rel="noopener noreferrer">GET DIRECTIONS</a>
+            </div>
+
+            <div class="visit-card reveal">
+              <span class="visit-card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <h3>Call to reserve</h3>
+              <p class="visit-card-sub">Prefer a voice? Ring us and we will keep the best table by the window.</p>
+              <a class="btn btn-champagne" style="width:100%" href="tel:+918282090226">+91 82820 90226</a>
+            </div>
+
+            <div class="visit-card whatsapp-card reveal">
+              <span class="visit-card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </span>
+              <h3>WhatsApp us</h3>
+              <p class="visit-card-sub">Menu questions, group plans or a quick reservation — one message away.</p>
+              <a class="btn btn-jade" style="width:100%" href="https://wa.me/918282090226?text=Namaskar%20Oriental%20Pearl!%20I%20would%20like%20to%20enquire%20about%20a%20table." target="_blank" rel="noopener noreferrer">START CHAT</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CRIMSON CTA BANNER -->
+    <section class="cta-banner">
+      <div class="container reveal">
+        <div class="cta-banner-eyebrow">THE TABLE IS SET</div>
+        <h2>
+          <span class="line-mask"><span class="line-inner">HUNGRY ALREADY?</span></span>
+          <span class="line-mask"><span class="line-inner"><em>The wok is lit.</em></span></span>
+        </h2>
+        <div class="cta-banner-btns">
+          <button class="btn btn-white" onclick="navigateTo('contact')">BOOK A TABLE</button>
+          <a class="btn btn-ghost-white" href="tel:+918282090226">+91 82820 90226</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       VIEW 2: MENU PAGE
+  ========================================================= -->
+  <section id="view-menu" class="view-section">
+    <div class="page-header">
+      <div class="container reveal">
+        <div class="eyebrow">THE MENU</div>
+        <h1 class="section-title">
+          <span class="line-mask"><span class="line-inner">A FULL TANGRA TABLE,</span></span>
+          <span class="line-mask"><span class="line-inner"><em>page by page</em></span></span>
+        </h1>
+        <p class="page-lead">Slow broths, hand-folded dim sums, roaring-wok noodles and gravies that earn their heat. Ask the concierge what to order first.</p>
+
+        <div class="menu-controls">
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="menuSearch" maxlength="60" placeholder="Search dishes — try 'prawn' or 'garlic'..." oninput="renderMenu()" />
+          </div>
+          <div class="filter-tabs">
+            <button class="filter-tab active" data-filter="all" onclick="setMenuFilter('all', this)">EVERYTHING</button>
+            <button class="filter-tab" data-filter="veg" onclick="setMenuFilter('veg', this)">🌿 VEG ONLY</button>
+            <button class="filter-tab" data-filter="nonveg" onclick="setMenuFilter('nonveg', this)">NON-VEG</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-body">
+      <div class="container" id="menuContainer"></div>
+      <div class="container">
+        <div class="menu-footnote">
+          As on our printed menu · All prices exclusive of 5% GST · Subject to change.<br>
+          Every fish dish is made exclusively with Bhetki · Prawn portions are 8 pieces · Open 12 PM – 11 PM, every day.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       VIEW 3: EVENTS & CATERING
+  ========================================================= -->
+  <section id="view-events" class="view-section">
+    <div class="events-hero">
+      <div class="events-hero-bg"></div>
+      <div class="container reveal">
+        <div class="eyebrow">EVENTS &amp; CATERING</div>
+        <h1 class="section-title">
+          <span class="line-mask"><span class="line-inner">FEASTS, HOSTED</span></span>
+          <span class="line-mask"><span class="line-inner"><em>properly.</em></span></span>
+        </h1>
+        <p class="page-lead">From a birthday table of ten to a full banquet by the Hooghly — our kitchen rolls out the same hand-folded, wok-fired craft at scale.</p>
+        <div class="occasion-tags">
+          <span class="occasion-tag">BIRTHDAYS</span>
+          <span class="occasion-tag">ANNIVERSARIES</span>
+          <span class="occasion-tag">CORPORATE LUNCHES</span>
+          <span class="occasion-tag">KITTY PARTIES</span>
+          <span class="occasion-tag">FAMILY REUNIONS</span>
+          <span class="occasion-tag">FESTIVAL FEASTS</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="packages-section">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">CATERING PACKAGES</div>
+          <h2 class="section-title">
+            <span class="line-mask"><span class="line-inner">PICK A LACQUER BOX,</span></span>
+            <span class="line-mask"><span class="line-inner"><em>we'll fill the table</em></span></span>
+          </h2>
+          <p class="page-lead">Per-person packages, minimum 15 guests. Our team tailors the final menu with you — every package is a starting point, not a rule.</p>
+        </div>
+
+        <div class="packages-grid">
+          <article class="pkg-card reveal">
+            <h3 class="pkg-name">SILVER LOTUS</h3>
+            <div class="pkg-price">₹350 <span>/person</span></div>
+            <p class="pkg-desc">A generous everyday feast for family tables and small gatherings.</p>
+            <ul class="pkg-list">
+              <li>Welcome platter</li>
+              <li>2 soups</li>
+              <li>4 starters</li>
+              <li>3 signature mains</li>
+              <li>Noodles &amp; fried rice</li>
+              <li>Dessert</li>
+            </ul>
+            <button class="btn btn-champagne" onclick="selectPackage('Silver Lotus (₹350/person)')">ENQUIRE ABOUT SILVER</button>
+          </article>
+
+          <article class="pkg-card featured reveal">
+            <span class="pkg-ribbon">MOST CHOSEN</span>
+            <h3 class="pkg-name">GOLDEN DRAGON</h3>
+            <div class="pkg-price">₹520 <span>/person</span></div>
+            <p class="pkg-desc">Our most-chosen celebration menu — dim sums meet the premium wok.</p>
+            <ul class="pkg-list">
+              <li>Everything in Silver Lotus</li>
+              <li>Dim sum selection</li>
+              <li>Prawn starter course</li>
+              <li>Chef's premium mains</li>
+              <li>Toffee walnut finale</li>
+            </ul>
+            <button class="btn btn-primary" onclick="selectPackage('Golden Dragon (₹520/person)')">ENQUIRE ABOUT GOLDEN</button>
+          </article>
+
+          <article class="pkg-card reveal">
+            <h3 class="pkg-name">IMPERIAL PEARL BANQUET</h3>
+            <div class="pkg-price">₹690 <span>/person</span></div>
+            <p class="pkg-desc">The full spectacle for milestone celebrations and corporate feasts.</p>
+            <ul class="pkg-list">
+              <li>Live counters</li>
+              <li>Chilli fish &amp; prawn courses</li>
+              <li>Full signature mains spread</li>
+              <li>Hand-pulled noodle station</li>
+              <li>Dessert platter</li>
+            </ul>
+            <button class="btn btn-champagne" onclick="selectPackage('Imperial Pearl Banquet (₹690/person)')">ENQUIRE ABOUT IMPERIAL</button>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-section" id="partyEnquirySection">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">PARTY ENQUIRY</div>
+          <h2 class="section-title">
+            <span class="line-mask"><span class="line-inner">TELL US THE OCCASION,</span></span>
+            <span class="line-mask"><span class="line-inner"><em>we'll call back</em></span></span>
+          </h2>
+          <p class="page-lead">Share a few details and our events team responds within a day with a menu, a price and a plan.</p>
+        </div>
+
+        <div class="form-card reveal">
+          <h3>Plan your feast</h3>
+          <p class="form-card-sub">Birthdays, anniversaries, office lunches or a full puja banquet — tell us the occasion and we'll call back with a tailored menu.</p>
+          <form id="partyForm" onsubmit="submitPartyForm(event)">
+            <div class="form-grid two-col">
+              <div class="field">
+                <label>NAME</label>
+                <input type="text" id="pName" maxlength="80" placeholder="Your name" required />
+              </div>
+              <div class="field">
+                <label>PHONE</label>
+                <input type="tel" id="pPhone" maxlength="15" placeholder="10-digit mobile number" required />
+              </div>
+              <div class="field">
+                <label>OCCASION</label>
+                <select id="pOccasion">
+                  <option>Birthday party</option>
+                  <option>Anniversary dinner</option>
+                  <option>Corporate lunch</option>
+                  <option>Kitty party</option>
+                  <option>Family reunion</option>
+                  <option>Festival / Puja banquet</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>PREFERRED DATE</label>
+                <input type="date" id="pDate" />
+              </div>
+              <div class="field">
+                <label>APPROX. GUESTS</label>
+                <input type="number" id="pGuests" value="20" min="10" max="500" />
+              </div>
+              <div class="field" style="grid-column: 1 / -1;">
+                <label>TELL US MORE</label>
+                <textarea id="pNotes" maxlength="500" placeholder="Veg preferences, dim sum station, cake cutting..."></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%; margin-top:18px;">✦ SEND ENQUIRY</button>
+            <div class="form-toast" id="partyToast"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- =========================================================
+       VIEW 4: CONTACT / BOOK A TABLE
+  ========================================================= -->
+  <section id="view-contact" class="view-section">
+    <div class="page-header">
+      <div class="container reveal">
+        <div class="eyebrow">FIND US</div>
+        <h1 class="section-title">
+          <span class="line-mask"><span class="line-inner">BOOK A TABLE,</span></span>
+          <span class="line-mask"><span class="line-inner"><em>or just call</em></span></span>
+        </h1>
+        <p class="page-lead">Reservations are confirmed by phone within a few hours. Walk-ins are always welcome, subject to the wok's mood.</p>
+      </div>
+    </div>
+
+    <div class="form-section">
+      <div class="container" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:28px; align-items:start;">
+        <div class="form-card reveal" style="margin-top:0;">
+          <h3>Book a Table</h3>
+          <p class="form-card-sub">Tell us when — we confirm every request by phone. Or simply call +91 82820 90226.</p>
+          <form id="bookingForm" onsubmit="submitBookingForm(event)">
+            <div class="form-grid">
+              <div class="field">
+                <label>NAME</label>
+                <input type="text" id="bName" maxlength="80" placeholder="Your full name" required />
+              </div>
+              <div class="field">
+                <label>PHONE</label>
+                <input type="tel" id="bPhone" maxlength="15" placeholder="10-digit mobile number" required />
+              </div>
+              <div class="field">
+                <label>DATE</label>
+                <input type="date" id="bDate" required />
+              </div>
+              <div class="field">
+                <label>TIME SLOT</label>
+                <select id="bTime">
+                  <option>12:30 PM</option>
+                  <option>1:30 PM</option>
+                  <option>2:30 PM</option>
+                  <option>7:00 PM</option>
+                  <option>8:00 PM</option>
+                  <option>9:00 PM</option>
+                  <option>9:30 PM</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>GUESTS</label>
+                <input type="number" id="bGuests" value="2" min="1" max="50" />
+              </div>
+              <div class="field">
+                <label>OCCASION</label>
+                <select id="bOccasion">
+                  <option>Casual dining</option>
+                  <option>Birthday celebration</option>
+                  <option>Anniversary</option>
+                  <option>Family dinner</option>
+                  <option>Business meal</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>SPECIAL REQUESTS</label>
+                <textarea id="bReq" maxlength="400" placeholder="Corner table, birthday candle, less spicy..."></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%; margin-top:18px;">CONFIRM MY TABLE</button>
+            <div class="form-toast" id="bookingToast"></div>
+          </form>
+        </div>
+
+        <div class="form-card reveal" style="margin-top:0;">
+          <h3>Reach us directly</h3>
+          <div class="direct-cards">
+            <a class="direct-row-card" href="tel:+918282090226">
+              <span class="direct-icon-box red">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <div>
+                <small>CALL US</small>
+                <strong>+91 82820 90226</strong>
+              </div>
+            </a>
+
+            <a class="direct-row-card" href="https://wa.me/918282090226" target="_blank" rel="noopener noreferrer">
+              <span class="direct-icon-box green">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </span>
+              <div>
+                <small>WHATSAPP</small>
+                <strong>Message the concierge desk</strong>
+              </div>
+            </a>
+
+            <a class="direct-row-card" href="https://maps.app.goo.gl/gTsHtCmqtWhDoX5a6" target="_blank" rel="noopener noreferrer">
+              <span class="direct-icon-box gold">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <small>VISIT</small>
+                <strong>337, Ground Floor, Nilkantha Sarkar St, Bagbazar, Sukhsanatantala, Chinsurah, Chandannagar, West Bengal 712136</strong>
+              </div>
+            </a>
+          </div>
+          <p style="font-size:13px; color:var(--muted); margin-top:16px; padding-top:14px; border-top:1px solid var(--border);">Open daily · 12:00 PM – 11:00 PM</p>
+
+          <div class="map-frame-wrap">
+            <iframe
+              title="Oriental Pearl Chandannagar Map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Oriental%20Pearl%20Nilkantha%20Sarkar%20St%20Chandannagar%20West%20Bengal%20712136&t=&z=16&ie=UTF8&iwloc=&output=embed">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BEFORE YOU ARRIVE FAQ -->
+    <div class="faq-section">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">GOOD TO KNOW</div>
+          <h2 class="section-title">
+            <span class="line-mask"><span class="line-inner">BEFORE YOU</span></span>
+            <span class="line-mask"><span class="line-inner"><em>arrive</em></span></span>
+          </h2>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GLOBAL FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" onclick="navigateTo('home')">
+            <svg class="brand-emblem" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="22" fill="#9E1F1E"/>
+              <circle cx="24" cy="24" r="18.5" stroke="#E5C274" stroke-width="1" stroke-dasharray="2 2"/>
+              <circle cx="24" cy="21" r="6.5" fill="#FAF8F5"/>
+              <path d="M11 31C14 28.2 18 28.2 21 31C24 28.2 28 28.2 31 31C33.2 29.2 35.5 29.2 37 31" stroke="#FAF8F5" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <div class="brand-text">
+              <span class="brand-title" style="color:#FFFFFF;">ORIENTAL PEARL</span>
+              <span class="brand-bn" style="color:#E5C274;">ওরিয়েন্টাল পার্ল</span>
+            </div>
+          </div>
+          <p class="footer-tagline">Authentic Tangra-style Chinese by the Hooghly — hand-folded dim sum, legendary chimney broth and true wok-hei fire.</p>
+          <span class="footer-bn-tag">ওরিয়েন্টাল পার্ল</span>
+        </div>
+
+        <div class="footer-col">
+          <h4>VISIT</h4>
+          <p>337, Ground Floor, Nilkantha Sarkar St, Bagbazar, Sukhsanatantala, Chinsurah, Chandannagar, West Bengal 712136</p>
+          <p>Open daily · 12:00 PM – 11:00 PM</p>
+          <a class="footer-link-inline" href="https://maps.app.goo.gl/gTsHtCmqtWhDoX5a6" target="_blank" rel="noopener noreferrer">📍 Get directions</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>EXPLORE</h4>
+          <button onclick="navigateTo('home')">Home</button>
+          <button onclick="navigateTo('menu')">Menu</button>
+          <button onclick="navigateTo('events')">Events &amp; Catering</button>
+          <button onclick="navigateTo('contact')">Book a Table</button>
+        </div>
+
+        <div class="footer-col">
+          <h4>CONTACT</h4>
+          <a href="tel:+918282090226">📞 +91 82820 90226</a>
+          <a href="https://wa.me/918282090226" target="_blank" rel="noopener noreferrer">💬 WhatsApp us</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 Oriental Pearl · Chandannagar, West Bengal
+        <em>Fired by the wok, by the Hooghly.</em>
+      </div>
+    </div>
+  </footer>
+  <!-- ================= PEARL CONCIERGE AI CHAT ================= -->
+  <button class="concierge-fab" id="conciergeFab" aria-label="Open Pearl Concierge" onclick="toggleConcierge()">
+    <svg width="26" height="26" viewBox="0 0 48 48" fill="none">
+      <circle cx="24" cy="24" r="19" stroke="#FAF8F5" stroke-width="2" stroke-dasharray="3 3" opacity="0.65"/>
+      <circle cx="24" cy="24" r="6" fill="#FAF8F5"/>
+    </svg>
+  </button>
+
+  <div class="concierge-modal" id="conciergeModal" role="dialog" aria-label="Pearl Concierge AI Host">
+    <div class="concierge-head">
+      <div class="concierge-head-left">
+        <svg width="32" height="32" viewBox="0 0 48 48" fill="none">
+          <circle cx="24" cy="24" r="22" fill="#7F1716" stroke="#E5C274" stroke-width="1.5"/>
+          <circle cx="24" cy="21" r="6" fill="#FAF8F5"/>
+          <path d="M13 32C16.5 29.5 20.5 29.5 24 32C27.5 29.5 31.5 29.5 35 32" stroke="#FAF8F5" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <h3>Pearl Concierge</h3>
+          <span>AI HOST · REPLIES INSTANTLY</span>
+        </div>
+      </div>
+      <button class="concierge-close" onclick="toggleConcierge()" aria-label="Close chat">✕</button>
+    </div>
+
+    <div class="concierge-messages" id="conciergeMessages">
+      <div class="concierge-welcome" id="conciergeWelcome">
+        <svg width="46" height="46" viewBox="0 0 48 48" fill="none" style="margin:0 auto;">
+          <circle cx="24" cy="24" r="22" fill="#9E1F1E"/>
+          <circle cx="24" cy="24" r="18" stroke="#E5C274" stroke-width="1" stroke-dasharray="2 2"/>
+          <circle cx="24" cy="21" r="6.5" fill="#FAF8F5"/>
+          <path d="M12 31C16 28.5 20 28.5 24 31C28 28.5 32 28.5 36 31" stroke="#FAF8F5" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <h4>Namaskar! I'm the Pearl Concierge.</h4>
+        <p>Ask me about dishes, timings, tables or planning a party — and if anything went wrong during your visit, tell me. I'll make it right.</p>
+        <div class="concierge-chips">
+          <button class="concierge-chip" onclick="sendQuickPrompt('What\'s your bestseller?')">What's your bestseller?</button>
+          <button class="concierge-chip" onclick="sendQuickPrompt('Do you have veg options?')">Do you have veg options?</button>
+          <button class="concierge-chip" onclick="sendQuickPrompt('Timings & location')">Timings &amp; location</button>
+          <button class="concierge-chip" onclick="sendQuickPrompt('Plan a party for 30')">Plan a party for 30</button>
+        </div>
+      </div>
+    </div>
+
+    <form class="concierge-input-bar" onsubmit="handleChatSubmit(event)">
+      <input type="text" id="conciergeInput" maxlength="300" placeholder="Ask the concierge..." autocomplete="off" />
+      <button type="submit" class="concierge-send" aria-label="Send message">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      </button>
+    </form>
+  </div>
+
+  <!-- Lightbox Modal for Guest Lens -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <div class="lightbox-inner" onclick="event.stopPropagation()">
+      <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-cap" id="lightboxCap"></div>
+    </div>
+  </div>
+  <script>
+    /* ================= API & SECURITY HELPERS ================= */
+const API_BASE = "/api";
+const RESTAURANT_WHATSAPP = "918282090226";
+
+function escapeHtml(str = "") {
+  return String(str).replace(/[&<>"']/g, (ch) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  }[ch]));
+}
+
+async function fetchJson(url, options = {}) {
+  const res = await fetch(url, options);
+  const contentType = res.headers.get("content-type") || "";
+  if (!contentType.includes("application/json")) {
+    throw new Error("Backend API not reachable (non-JSON response)");
+  }
+  const data = await res.json();
+  if (!res.ok) {
+    throw new Error(data.error || "Request failed");
+  }
+  return data;
+}
+
+function getSessionId() {
+  let sid = localStorage.getItem("op_session_id");
+  if (!sid) {
+    const bytes = new Uint8Array(8);
+    window.crypto.getRandomValues(bytes);
+    sid = "sess_" + Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+    localStorage.setItem("op_session_id", sid);
+  }
+  return sid;
+}
+
+function openRestaurantWhatsApp(lines) {
+  const waUrl = `https://wa.me/${RESTAURANT_WHATSAPP}?text=${encodeURIComponent(lines.join("\n"))}`;
+  const waWindow = window.open(waUrl, "_blank");
+  if (waWindow) {
+    waWindow.opener = null;
+  } else {
+    window.location.href = waUrl;
+  }
+}
+
+/* ================= GUEST LENS PHOTOS ================= */
+const GUEST_PHOTOS_ROW_1 = [
+  { src: "images/97015.jpg", caption: "ORIENTAL PEARL · BAGBAZAR", wide: false },
+  { src: "images/97016.jpg", caption: "LANTERN-LIT DINING ROOM", wide: false },
+  { src: "images/97008.jpg", caption: "SIGNATURE DISH PLATING", wide: true },
+  { src: "images/97012.jpg", caption: "HAND-FOLDED ROSE DIM SUMS", wide: true },
+  { src: "images/97010.jpg", caption: "CANTONESE GRAVY & TANGRA WOK", wide: false }
+];
+
+const GUEST_PHOTOS_ROW_2 = [
+  { src: "images/97011.jpg", caption: "FROM THE KITCHEN PASS", wide: true },
+  { src: "images/97014.jpg", caption: "WOK-TOSSED NOODLES & BOK CHOY", wide: false },
+  { src: "images/97009.jpg", caption: "SPICY GUAVA SIGNATURE COOLER", wide: false },
+  { src: "images/97017.jpg", caption: "BASIL FRIED RICE & CASHEW CHICKEN", wide: true },
+  { src: "images/97018.jpg", caption: "STEAMING MIXED SEAFOOD GRAVY", wide: false }
+];
+
+function buildGuestLens() {
+  const wrap = document.getElementById("guestLensRows");
+  if (!wrap) return;
+
+  const makeRow = (photos, dir) => {
+    const doubled = [...photos, ...photos];
+    return `
+      <div class="guest-marquee-row">
+        <div class="guest-track ${dir}">
+          ${doubled.map((p) => `
+            <div class="guest-photo-card ${p.wide ? "wide" : ""}" data-src="${escapeHtml(p.src)}" data-cap="${escapeHtml(p.caption)}">
+              <img src="${escapeHtml(p.src)}" alt="${escapeHtml(p.caption)}" loading="lazy">
+              <div class="guest-photo-caption">${escapeHtml(p.caption)}</div>
+            </div>
+          `).join("")}
+        </div>
+      </div>`;
+  };
+
+  wrap.innerHTML = makeRow(GUEST_PHOTOS_ROW_1, "left") + makeRow(GUEST_PHOTOS_ROW_2, "right");
+
+  wrap.addEventListener("click", (e) => {
+    const card = e.target.closest(".guest-photo-card");
+    if (!card) return;
+    openLightbox(card.dataset.src, card.dataset.cap);
+  });
+}
+
+function openLightbox(src, cap) {
+  document.getElementById("lightboxImg").src = src;
+  document.getElementById("lightboxCap").textContent = cap;
+  document.getElementById("lightbox").classList.add("open");
+}
+
+function closeLightbox() {
+  document.getElementById("lightbox").classList.remove("open");
+}
+
+/* ================= MENU (FETCH ONCE FROM MONGODB + INSTANT LOCAL FILTER) ================= */
+let activeMenuFilter = "all";
+let cachedMenuCategories = null;
+
+function setMenuFilter(filter, btn) {
+  activeMenuFilter = filter;
+  document.querySelectorAll(".filter-tab").forEach((t) => t.classList.remove("active"));
+  btn.classList.add("active");
+  fetchAndRenderMenu();
+}
+
+function renderMenu() {
+  fetchAndRenderMenu();
+}
+
+function renderSpice(level) {
+  if (!level) return "";
+  return `<div class="spice-dots" title="Spice level ${Number(level)}/3">
+    <span class="spice-dot ${level >= 1 ? "on" : ""}"></span>
+    <span class="spice-dot ${level >= 2 ? "on" : ""}"></span>
+    <span class="spice-dot ${level >= 3 ? "on" : ""}"></span>
+  </div>`;
+}
+
+async function fetchAndRenderMenu() {
+  const container = document.getElementById("menuContainer");
+  if (!container) return;
+
+  if (!cachedMenuCategories) {
+    container.innerHTML = `<p style="text-align:center;color:var(--muted);padding:42px 0;font-family:var(--font-serif);font-style:italic;font-size:19px;">Loading menu from the wok...</p>`;
+    try {
+      const data = await fetchJson(`${API_BASE}/menu`);
+      cachedMenuCategories = data.categories || [];
+    } catch (err) {
+      container.innerHTML = `<p style="text-align:center;color:var(--muted);padding:44px 16px;font-family:var(--font-serif);font-style:italic;font-size:19px;">Menu connects live once the Express + MongoDB server is running.</p>`;
+      return;
+    }
+  }
+
+  const q = (document.getElementById("menuSearch")?.value || "").trim().toLowerCase();
+
+  const filteredCategories = cachedMenuCategories
+    .map((cat) => ({
+      ...cat,
+      items: cat.items.filter((item) => {
+        const matchesDiet =
+          activeMenuFilter === "all" ||
+          (activeMenuFilter === "veg" && (item.diet === "veg" || item.diet === "both")) ||
+          (activeMenuFilter === "nonveg" && (item.diet === "nonveg" || item.diet === "both"));
+        const matchesQuery =
+          !q ||
+          item.name.toLowerCase().includes(q) ||
+          item.desc.toLowerCase().includes(q) ||
+          cat.title.toLowerCase().includes(q);
+        return matchesDiet && matchesQuery;
+      })
+    }))
+    .filter((cat) => cat.items.length > 0);
+
+  if (!filteredCategories.length) {
+    container.innerHTML = `<p style="text-align:center;color:var(--muted);padding:48px 0;font-family:var(--font-serif);font-style:italic;font-size:20px;">No dishes match "${escapeHtml(q)}" — try searching 'chilli', 'prawn', or 'dim sum'.</p>`;
+    return;
+  }
+
+  container.innerHTML = filteredCategories.map((cat) => `
+    <div class="menu-category">
+      <div class="menu-cat-header">
+        <h2 class="menu-cat-title">${escapeHtml(cat.title)}</h2>
+        <span class="menu-cat-note">${escapeHtml(cat.note || "")}</span>
+      </div>
+      <div class="menu-items-grid">
+        ${cat.items.map((item) => {
+          const showIcon = item.diet === "veg" || item.diet === "nonveg";
+          const iconHtml = showIcon ? `<span class="diet-mark ${item.diet === "nonveg" ? "nonveg" : ""}"></span>` : "";
+
+          const visibleVariants = (item.variants || []).filter((v) => {
+            if (activeMenuFilter === "all") return true;
+            const vegLabels = ["Veg", "Regular", "Large", "Single", "Double"];
+            return activeMenuFilter === "veg" ? vegLabels.includes(v.label) : v.label !== "Veg";
+          });
+
+          const variantsHtml = visibleVariants.length
+            ? `<div class="variant-chips ${showIcon ? "" : "no-icon"}">
+                ${visibleVariants.map((v) => `<span class="variant-chip">${escapeHtml(v.label)} <strong>${escapeHtml(v.price)}</strong></span>`).join("")}
+              </div>`
+            : "";
+
+          return `
+            <div class="menu-item">
+              <div class="menu-item-top">
+                <div class="menu-item-name-wrap">
+                  ${iconHtml}
+                  <span class="menu-item-name">${escapeHtml(item.name)}</span>
+                </div>
+                <span class="menu-item-price">${escapeHtml(item.price)}</span>
+              </div>
+              <div class="menu-item-desc-row ${showIcon ? "" : "no-icon"}">
+                <p class="menu-item-desc">${escapeHtml(item.desc)}</p>
+                ${renderSpice(item.spice)}
+              </div>
+              ${variantsHtml}
+            </div>`;
+        }).join("")}
+      </div>
+    </div>
+  `).join("");
+}
+
+/* ================= FAQ ACCORDION ================= */
+    const FAQS = [
+  { q: "What are your timings?", a: "We are open every single day of the week, from 12:00 PM to 11:00 PM — serving lunch from noon and dinner right through eleven." },
+  { q: "Do you have vegetarian options?", a: "Yes — we have a dedicated Veg Garden starters section, Veg Mains (like Wok-Seared Chinese Greens, Chilli Tofu with Cashews and Braised Monk Vegetables), plus Veg versions of our Chimney Soup, Dim Sums, Hakka Chow Mein and Fried Rice." },
+  { q: "How much does a meal for two cost?", a: "An approximate meal for two costs ₹550–₹750 depending on whether you add seafood (Bhetki fish or prawns) and signature coolers." },
+  { q: "Can I book a table by phone instead?", a: "Of course! Call us directly at +91 82820 90226 or message us on WhatsApp and we'll hold the best table for you." },
+  { q: "Do you host birthday parties and group events?", a: "Yes! We host birthdays, anniversaries, corporate lunches, kitty parties and family banquets with tailored per-person packages starting at ₹350/person (minimum 15 guests)." }
+];
+
+function buildFaqs() {
+  const faqList = document.getElementById("faqList");
+  if (!faqList) return;
+  faqList.innerHTML = FAQS.map((f, i) => `
+    <div class="faq-item" id="faq-${i}">
+      <button class="faq-trigger" onclick="toggleFaq(${i})">
+        <span>${escapeHtml(f.q)}</span>
+        <span class="faq-plus">+</span>
+      </button>
+      <div class="faq-panel"><p>${escapeHtml(f.a)}</p></div>
+    </div>
+  `).join("");
+}
+
+function toggleFaq(idx) {
+  const item = document.getElementById(`faq-${idx}`);
+  const panel = item.querySelector(".faq-panel");
+  const isOpen = item.classList.contains("open");
+  document.querySelectorAll(".faq-item").forEach((el) => {
+    el.classList.remove("open");
+    el.querySelector(".faq-panel").style.maxHeight = null;
+  });
+  if (!isOpen) {
+    item.classList.add("open");
+    panel.style.maxHeight = panel.scrollHeight + "px";
+  }
+}
+
+/* ================= NAVIGATION & SCROLL REVEAL ================= */
+function navigateTo(view) {
+  document.querySelectorAll(".view-section").forEach((v) => v.classList.remove("active"));
+  const target = document.getElementById(`view-${view}`);
+  if (target) target.classList.add("active");
+
+  document.querySelectorAll(".desktop-nav button").forEach((b) => {
+    b.classList.toggle("active", b.dataset.nav === view);
+  });
+
+  if (view === "menu") fetchAndRenderMenu();
+
+  closeDrawer();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  setTimeout(observeReveals, 80);
+}
+
+function goStory() {
+  navigateTo("home");
+  setTimeout(() => {
+    const el = document.getElementById("tangra-story");
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, 120);
+}
+
+function toggleDrawer() {
+  const drawer = document.getElementById("mobileDrawer");
+  const open = drawer.classList.toggle("open");
+  document.getElementById("hamburgerIcon").innerHTML = open
+    ? '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>'
+    : '<line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/>';
+}
+
+function closeDrawer() {
+  document.getElementById("mobileDrawer").classList.remove("open");
+  document.getElementById("hamburgerIcon").innerHTML =
+    '<line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/>';
+}
+
+function selectPackage(pkgName) {
+  const notes = document.getElementById("pNotes");
+  notes.value = `Interested in the ${pkgName} package. `;
+  document.getElementById("partyEnquirySection").scrollIntoView({ behavior: "smooth" });
+  notes.focus();
+}
+
+/* ================= FORMS -> MONGODB API + WHATSAPP ================= */
+async function submitPartyForm(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button[type="submit"]');
+  const toast = document.getElementById("partyToast");
+  const origText = btn.textContent;
+
+  const payload = {
+    name: document.getElementById("pName").value.trim(),
+    phone: document.getElementById("pPhone").value.trim(),
+    occasion: document.getElementById("pOccasion").value,
+    preferredDate: document.getElementById("pDate").value,
+    guests: Number(document.getElementById("pGuests").value) || 20,
+    notes: document.getElementById("pNotes").value.trim()
+  };
+
+  btn.disabled = true;
+  btn.textContent = "SENDING ENQUIRY...";
+
+  try {
+    const data = await fetchJson(`${API_BASE}/enquiries`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    });
+
+    const refCode = data.enquiry.referenceCode;
+    toast.textContent = `Thank you, ${payload.name}! Ref ${refCode} saved for ${payload.guests} guests. Opening WhatsApp to send to +91 82820 90226...`;
+    toast.classList.add("show");
+    e.target.reset();
+
+    openRestaurantWhatsApp([
+      "Namaskar Oriental Pearl! New Party & Catering Enquiry:",
+      `Ref: ${refCode}`,
+      `Name: ${payload.name}`,
+      `Phone: ${payload.phone}`,
+      `Occasion: ${payload.occasion}`,
+      `Preferred Date: ${payload.preferredDate || "Not specified"}`,
+      `Approx. Guests: ${payload.guests}`,
+      `Details: ${payload.notes || "None"}`
+    ]);
+  } catch (err) {
+    toast.textContent = `Could not submit enquiry: ${err.message}. Please call +91 82820 90226 directly.`;
+    toast.classList.add("show");
+  } finally {
+    btn.disabled = false;
+    btn.textContent = origText;
+  }
+}
+
+async function submitBookingForm(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button[type="submit"]');
+  const toast = document.getElementById("bookingToast");
+  const origText = btn.textContent;
+
+  const payload = {
+    name: document.getElementById("bName").value.trim(),
+    phone: document.getElementById("bPhone").value.trim(),
+    date: document.getElementById("bDate").value,
+    timeSlot: document.getElementById("bTime").value,
+    guests: Number(document.getElementById("bGuests").value) || 2,
+    occasion: document.getElementById("bOccasion").value,
+    specialRequests: document.getElementById("bReq").value.trim()
+  };
+
+  btn.disabled = true;
+  btn.textContent = "CONFIRMING...";
+
+  try {
+    const data = await fetchJson(`${API_BASE}/reservations`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    });
+
+    const refCode = data.reservation.referenceCode;
+    toast.textContent = `Namaskar ${payload.name}! Table request ${refCode} for ${payload.guests} guests at ${payload.timeSlot} is saved. Opening WhatsApp to send to +91 82820 90226...`;
+    toast.classList.add("show");
+    e.target.reset();
+    document.getElementById("bDate").value = new Date().toISOString().split("T")[0];
+
+    openRestaurantWhatsApp([
+      "Namaskar Oriental Pearl! New Table Reservation Request:",
+      `Ref: ${refCode}`,
+      `Name: ${payload.name}`,
+      `Phone: ${payload.phone}`,
+      `Date: ${payload.date}`,
+      `Time Slot: ${payload.timeSlot}`,
+      `Guests: ${payload.guests}`,
+      `Occasion: ${payload.occasion}`,
+      `Special Requests: ${payload.specialRequests || "None"}`
+    ]);
+  } catch (err) {
+    toast.textContent = `Could not save booking: ${err.message}. Please call +91 82820 90226 directly.`;
+    toast.classList.add("show");
+  } finally {
+    btn.disabled = false;
+    btn.textContent = origText;
+  }
+}
+
+/* ================= PEARL CONCIERGE -> MONGODB API ================= */
+function toggleConcierge() {
+  document.getElementById("conciergeModal").classList.toggle("open");
+}
+
+function sendQuickPrompt(text) {
+  processConciergeMessage(text);
+}
+
+function handleChatSubmit(e) {
+  e.preventDefault();
+  const input = document.getElementById("conciergeInput");
+  const text = input.value.trim();
+  if (!text) return;
+  input.value = "";
+  processConciergeMessage(text);
+}
+
+async function processConciergeMessage(text) {
+  const welcome = document.getElementById("conciergeWelcome");
+  if (welcome) welcome.style.display = "none";
+
+  const box = document.getElementById("conciergeMessages");
+  const userEl = document.createElement("div");
+  userEl.className = "chat-bubble user";
+  userEl.textContent = text;
+  box.appendChild(userEl);
+
+  const typingEl = document.createElement("div");
+  typingEl.className = "chat-bubble bot";
+  typingEl.innerHTML = `<div class="typing-dots"><span></span><span></span><span></span></div>`;
+  box.appendChild(typingEl);
+  box.scrollTop = box.scrollHeight;
+
+  try {
+    const [data] = await Promise.all([
+      fetchJson(`${API_BASE}/concierge`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ message: text, sessionId: getSessionId() })
+      }),
+      new Promise((r) => setTimeout(r, 600))
+    ]);
+
+    typingEl.textContent = data.reply || "Please call +91 82820 90226 anytime!";
+  } catch (err) {
+    typingEl.textContent = "Unable to reach the Pearl Concierge server right now — please ring +91 82820 90226.";
+  }
+
+  box.scrollTop = box.scrollHeight;
+}
+
+/* ================= IMAGE FALLBACKS & INIT ================= */
+function wireImageFallbacks() {
+  document.querySelectorAll("img[data-fallback]").forEach((img) => {
+    img.addEventListener("error", () => {
+      if (img.dataset.fallback && img.src !== img.dataset.fallback) {
+        img.src = img.dataset.fallback;
+      }
+    }, { once: true });
+  });
+}
+
+function observeReveals() {
+  const targets = document.querySelectorAll(".reveal, .reveal-arch");
+  if (!("IntersectionObserver" in window)) {
+    targets.forEach((el) => el.classList.add("visible"));
+    return;
+  }
+
+  document.documentElement.classList.add("js-ready");
+
+  const obs = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          obs.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.08 }
+  );
+
+  targets.forEach((el) => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight * 0.95) {
+      el.classList.add("visible");
+    } else {
+      obs.observe(el);
+    }
+  });
+}
+
+window.addEventListener("scroll", () => {
+  const header = document.getElementById("siteHeader");
+  if (header) header.classList.toggle("scrolled", window.scrollY > 12);
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+  wireImageFallbacks();
+  buildGuestLens();
+  buildFaqs();
+  observeReveals();
+
+  const bDate = document.getElementById("bDate");
+  if (bDate) bDate.value = new Date().toISOString().split("T")[0];
+});
+</script>
+</body>
+</html>
